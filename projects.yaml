@@ -662,3 +662,9 @@ projects:
     category: nlp
     show: True
 
+  - name: Advanced Production Hybrid RAG Engine
+    homepage: https://shashanks1011-advanced-hybrid-rag-app-sofcpx.streamlit.app/
+    description: Open-source Hybrid RAG app combining BM25, isolated ChromaDB, FlashRank reranking, prompt security guardrails, and Groq streaming
+    github_id: ShashankS1011/advanced-hybrid-rag
+    category: nlp
+    show: True
